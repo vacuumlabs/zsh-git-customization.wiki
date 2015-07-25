@@ -1,10 +1,12 @@
-.# ZSH 
+# ZSH 
 
 Start using zsh as your default shell. There exist a lot of pre-configured themes and plugins for zsh.
 
 https://github.com/robbyrussell/oh-my-zsh
 
 Marcelka is currently quite happy with robbyrussell (default) zsh theme, you can further customize this to your needs. Also "agnoster" theme looks fine (if you have the proper fonts installed).
+
+Rule of thumb is: almost any theme you use, you will be MUCH better off, than just with plain bash.
 
 # ZSHRC
 
