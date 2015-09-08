@@ -52,7 +52,7 @@ Jeden priklad (vsetko sa spravilo samo, vratane nazvu, locations, a vyberecursiv
     function v() { vim "$@"; ls}
     
     # there are more project-specific aliases here. Examples (say, you work on project named potato):
-    # alias ssspot='ssh ubuntu@potato.com'
+    # alias sspot='ssh ubuntu@potato.com'
     # alias cdpot='cd ~/projects/potato; ls'
     source ~/.aliases
 
