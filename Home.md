@@ -16,7 +16,9 @@ Rule of thumb is: almost any theme you use, you will be MUCH better off, than ju
     alias ls='ls --color' #I like color
     alias l='ls -lFh'     #size,show type,human readable
     alias la='ls -lAFh'   #long list,show almost all,show type,human readable
-    alias lr='ls -tRFh'   #sorted by date,recursive,show type,human readable
+    alias lr='ls -tRFh'   #sorted by date,rz fotaku a nie z mobilu), a spravi z toho "story". Jasne ze rucne by sa to dalo vybrat este lepsie, a ze tam chybaju vtipne komentare, je super ze sa to cele spravi uplne automagically, a ak nieco nafotite, tak potom s takmer nulovou namahou mozete Kubickovi ukazat nejake fotky.
+
+Jeden priklad (vsetko sa spravilo samo, vratane nazvu, locations, a vyberecursive,show type,human readable
     alias lt='ls -ltFh'   #long list,sorted by date,show type,human readable
     alias ,='ls'
     alias ,,='la'
@@ -50,8 +52,8 @@ Rule of thumb is: almost any theme you use, you will be MUCH better off, than ju
     function v() { vim "$@"; ls}
     
     # there are more project-specific aliases here. Examples:
-    # alias ssskill='ssh ubuntu@skillandia.com'
-    # alias cdskill='cd ~/projects/skillandia; ls'
+    # alias ssskill='ssh ubuntu@myawsmachine.com'
+    # alias cdskill='cd ~/projects/myproject; ls'
     source ~/.aliases
 
 # GIT 
